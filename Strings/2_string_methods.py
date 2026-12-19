@@ -11,3 +11,12 @@ print(s.find("m", 16)) # return the first string of starts searching from 16th i
 print(s.count("m")) # counts the total number of occurances of m in the string
 print(s.startswith("py")) # return true only if the string starts with given string
 print(s.endswith("ing  ")) # returns true only if the string ends with given string
+
+#Converting a Long String into list of strings
+print("Java Python C".split())
+print("Java,Python,C".split(","))
+
+# join them into Long String
+languages = ["Java", "C++", "C", "Python"]
+print(" ".join(languages))
+print("-".join(languages))
