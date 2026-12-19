@@ -27,8 +27,13 @@ if name:
 elif not name:
     print("Name does not exists.")   
 
-#Diffrence between the follwing:
+#Diffrence between the follwing: !important
 print(bool(0 == False))
 print(0==False)
 print(0 is False) 
 print(bool([]==False))
+
+#Exceptional case of none:
+x = None
+print(x is None)  # True
+print(x == None)  # True
