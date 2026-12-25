@@ -19,4 +19,4 @@ print(x,y)
 x, y = y, x #Swapping elegently
 print(x,y)
 
-# NOTE: tuple is immutable but can contains immutable objects such as list. We can modify the list but not tuple.
+# NOTE: Tuple is immutable but can contains immutable objects such as list. We can modify the list but not tuple.
