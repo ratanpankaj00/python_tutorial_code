@@ -1,6 +1,7 @@
 a = 80
 b = 5
-
+c = 20
+print(a>c>b) # Python supports chained comparison
 
 #Arithmetic operators
 print(a+b) #Addition
