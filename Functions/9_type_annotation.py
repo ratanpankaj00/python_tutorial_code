@@ -1,5 +1,7 @@
 from typing import Optional, Union
 
+# Content : TYPE HINT| TYPE ANNOTATION | OPTIONAL | UNION TYPES
+
 # Python is dynamically typed, meaning you don't need to declare variable types explicitly.
 #Python provide type hints for this purpose.
 def add(a:int, b:int) -> int:
