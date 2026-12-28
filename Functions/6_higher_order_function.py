@@ -20,15 +20,3 @@ add_10 = outer(10)
 print(add_10(5))
 print(add_10(20))
 
-# DECORATORS
-
-def wrapper(func):
-    print("Before function")
-    func()
-    print("After function")
-
-def greet():
-    print("Hello!")
-
-greet1 = wrapper(greet)
-greet1()

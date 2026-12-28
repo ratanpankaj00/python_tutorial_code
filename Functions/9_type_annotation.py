@@ -29,7 +29,7 @@ student: tuple[int, str] = (101, "Ratan") # Tuple containing an integer and stri
 numbers: set[int] = {1, 2, 3} # Set of integers
 
 # Optional and UNION types: sometimes a function can accept multiple types or return NONE
-def display(value: int | str) -> none:
+def display(value: int | str) -> None:
     print(value)
 
 def find_student(roll: int) -> str|None:
