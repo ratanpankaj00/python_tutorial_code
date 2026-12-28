@@ -27,3 +27,5 @@ a = 10
 b = 10
 print(a == b)
 print(hash(a) == hash(b))
+
+# NOTE: Any hashable item can be used as dictionary key.
